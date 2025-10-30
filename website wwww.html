@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gabriel’s Junk Removal and Collection</title>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      /* ====== BASE ====== */
+      :root {
+        --orange: #f26522;
+        --dark-grey: #2b2b2b;
+        --light-grey: #f5f5f5;
+        --white: #ffffff;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background-color: var(--light-grey);
+        color: var(--dark-grey);
+        line-height: 1.6;
+      }
+
+      h1, h2, h3 {
+        font-weight: 600;
+        margin: 0;
+      }
+
+      img {
+        max-width: 100%;
+        border-radius: 10px;
+        height: auto;
+      }
+
+      /* ====== HEADER ====== */
+      header {
+        background: var(--white);
+        padding: 20px 40px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .header-text h1 {
+        font-size: 2rem;
+        color: var(--orange);
+      }
+
+      .tagline {
+        color: #555;
+        font-size: 1rem;
+      }
+
+      /* ====== HERO SECTION ====== */
+      .hero {
+        position: relative;
+        text-align: center;
+        color: var(--white);
+        padding: 100px 20px;
+        background: url("https://images.unsplash.com/photo-1616628186327-95b1b94b8f73?auto=format&fit=crop&w=1800&q=80")
+          center/cover no-repeat;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(43, 43, 43, 0.6);
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero h2 {
+        font-size: 2.8rem;
+        color: var(--orange);
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      /* ====== SERVICES ====== */
+      section#services {
+        padding: 80px 20px;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      section#services h2 {
+        text-align: center;
+        color: var(--orange);
+        margin-bottom: 40px;
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .service {
+        background: var(--white);
+        border-radius: 16px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease;
+      }
+
+      .service:hover {
+        transform: translateY(-6px);
+      }
+
+      .service svg {
+        width: 45px;
+        height: 45px;
+        color: var(--orange);
+        margin-bottom: 15px;
+      }
+
+      .service img {
+        margin-top: 15px;
+        border-radius: 10px;
+      }
+
+      /* ====== BOOKING FORM ====== */
+      section#booking {
+        background: var(--dark-grey);
+        color: var(--white);
+        padding: 70px 20px;
+      }
+
+      section#booking h2 {
+        text-align: center;
+        color: var(--orange);
+        margin-bottom: 30px;
+      }
+
+      form {
+        max-width: 600px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      input, textarea, select {
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        font-size: 1rem;
+        width: 100%;
+      }
+
+      textarea {
+        resize: vertical;
+      }
+
+      button {
+        background-color: var(--orange);
+        color: var(--white);
+        border: none;
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      button:hover {
+        background-color: #d75318;
+      }
+
+      /* ====== FOOTER ====== */
+      footer {
+        background-color: var(--white);
+        color: var(--dark-grey);
+        text-align: center;
+        padding: 25px;
+        font-size: 0.9rem;
+        border-top: 3px solid var(--orange);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="header-text">
+        <h1>Gabriel’s Junk Removal</h1>
+        <p class="tagline">Fast • Reliable • Eco-Friendly • Affordable</p>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-content">
+        <h2>Clean Spaces, Fresh Starts</h2>
+        <p>Transform your clutter into clean, livable space with our professional junk removal and recycling services.</p>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <div class="service">
+          <i data-lucide="gift"></i>
+          <h3>Free Pickup</h3>
+          <p>We collect reusable small items like clothes, toys, cards, and electronics. .</p>
+          <img src="https://images.unsplash.com/photo-1713730060332-2e478ce2e318?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Free pickup service" />
+        </div>
+
+        <div class="service">
+          <i data-lucide="repeat"></i>
+          <h3>Trade Service</h3>
+          <p>Exchange tools, goods, or useful materials for our junk removal services — a smart way to keep waste out of landfills.</p>
+          <img src="https://plus.unsplash.com/premium_photo-1663126670319-1e0e7f232696?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1632" alt="Trade junk removal" />
+        </div>
+
+        <div class="service">
+          <i data-lucide="truck"></i>
+          <h3>Full-Service Removal</h3>
+          <p>From furniture to renovation debris, we’ll handle it all with professionalism and eco-conscious disposal.</p>
+          <img src="https://images.unsplash.com/photo-1584786454449-ecc77738684c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074" alt="Full service junk removal truck" />
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking">
+      <h2>Book Your Pickup</h2>
+      <form>
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="tel" name="phone" placeholder="Phone Number" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="text" name="address" placeholder="Pickup Address" required />
+        <textarea name="description" rows="4" placeholder="Describe your items..." required></textarea>
+        <label for="date">Preferred Pickup Date:</label>
+        <input type="date" name="date" required />
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      &copy; 2025 Gabriel’s Junk Removal and Collection | gabriel.junkremovalandcollect@gmail.com
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
+
+
